@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "402101909348",
+    "project_id": "huellitas-seguras-f46cb",
+    "storage_bucket": "huellitas-seguras-f46cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:402101909348:android:497668a125f35f49876c71",
+        "android_client_info": {
+          "package_name": "com.example.huellitasegura"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "402101909348-piv5vs64nealtvh0v1e0lk1u8krhot8d.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHiifGQoFqORvOBFC2FFgMXoV8SWH4pDI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "402101909348-piv5vs64nealtvh0v1e0lk1u8krhot8d.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Huellita Segura</string>
+
+    <string-array name="tipos_mascota">
+        <item>Seleccionar mascota</item>
+        <item>Perro</item>
+        <item>Gato</item>
+    </string-array>
+
+    <string-array name="sexos_mascota">
+        <item>Seleccionar sexo</item>
+        <item>Macho</item>
+        <item>Hembra</item>
+    </string-array>
+</resources>
